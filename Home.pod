@@ -1,4 +1,12 @@
 =head1 Welcome to the instantsharing wiki!
 
-=head1 Presentation
+=head2  Presentation
+InstantSharing is a simple web tool to exchange easily files. The tool is made for small companies which want to adopt a web based a secure way for exchanging files.
+InstantSharing is a pure Java/tomcat + HTML/CSS/Javascript project, normally easy to deploy and configure.
+InstantSharing needs PostgreSQL to manage accounts.
+
+In a future development, There will be 2 options to install Instantsharing: with or without database.
+
+The development is in progress so right now, this tools is not available for production.
+
 
