@@ -1,5 +1,8 @@
 =head1 Welcome to the instantsharing wiki!
 
+[[InstantSharing/WebContent/pictures/instantsharingLogo.PNG]]
+
+
 =head2  Presentation
 
 InstantSharing is a simple web tool to exchange easily files. The tool is made for small companies which want to adopt a web based and secure way for exchanging files.
